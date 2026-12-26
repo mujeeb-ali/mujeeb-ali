@@ -12,7 +12,7 @@ I'm **Mujeeb Ur Rehman Shah**, a computer science student at **Sukkur IBA Univer
 
 I also earned the **Google Cybersecurity Professional Certificate**, where I practiced investigating security events using Linux, SQL, Python, Splunk and Chronicle.
 
-<img src="assets/terminal.svg" width="100%" alt="Animated terminal showing my interests in web apps, computer vision and access control testing">
+<img src="https://raw.githubusercontent.com/mujeeb-ali/mujeeb-ali/main/assets/terminal.svg" width="100%" alt="Animated terminal showing my interests in web apps, computer vision and access control testing">
 
 ### `> ls projects/`
 
