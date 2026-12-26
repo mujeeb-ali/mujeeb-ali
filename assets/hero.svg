@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 218" width="880" height="218">
+<defs><linearGradient id="night"><stop stop-color="#081322"/><stop offset="1" stop-color="#103648"/></linearGradient></defs>
+<rect width="880" height="218" rx="18" fill="url(#night)"/>
+<g font-family="monospace" fill="#67f5d4" font-size="17"><text x="36" y="49" letter-spacing="3">@MUJEEB-ALI</text>
+<text x="34" y="111" font-family="Arial,sans-serif" font-size="43" font-weight="700" fill="#f4fbff">Mujeeb Ur Rehman Shah</text>
+<text x="36" y="162" fill="#b6dbea" font-size="20">Full-stack development · AI · Cybersecurity</text></g>
+<g transform="translate(744 109)" stroke="#51e6d1" fill="none">
+<circle r="88" opacity=".25"/><circle r="76" stroke-width="4" stroke-dasharray="44 12 4 12"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="32s" repeatCount="indefinite"/></circle>
+<path d="M0-54L45-36V-3Q45 33 0 56Q-45 33-45-3V-36Z" fill="#0a2132" stroke-width="3"/>
+<path d="M-13-14L-28 0L-13 14M13-14L28 0L13 14M6-21L-6 21" stroke="#fff" stroke-width="4" stroke-linecap="round"/></g></svg>
