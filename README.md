@@ -1,6 +1,7 @@
 <img src="assets/hero.svg" width="100%" alt="Mujeeb Ur Rehman Shah — Full-stack development, AI and cybersecurity">
 
 <p align="center">
+  <a href="https://mujeeb-ali.github.io/"><b>Portfolio</b></a> ·
   <a href="https://www.linkedin.com/in/mujeeb-ur-rehman-shah/"><b>LinkedIn</b></a> ·
   <a href="mailto:mujeebalishah147@gmail.com"><b>Email</b></a> ·
   <a href="https://github.com/mujeeb-ali?tab=repositories"><b>Repositories</b></a>
@@ -16,19 +17,26 @@ I also earned the **Google Cybersecurity Professional Certificate**, where I pra
 
 ### `> ls projects/`
 
-**01 · [Sukkur IBA AI Chatbot](https://github.com/mujeeb-ali/SIBA_Chatbot)**  
+**01 · [ParseLab](https://github.com/mujeeb-ali/ParseLab) · [Try the live compiler lab](https://parse-labon-vercell-bbib.vercel.app/#/overview)**  
+I worked on the regex engine, automata, API and deployment for this team project. Try typing `price + tax * rate` to follow the expression from tokens to a parse tree.
+
+`Python` `FastAPI` `React`
+
+[![ParseLab live pipeline](https://raw.githubusercontent.com/mujeeb-ali/ParseLabonVercell/main/.github/preview.svg)](https://parse-labon-vercell-bbib.vercel.app/#/overview)
+
+**02 · [Sukkur IBA AI Chatbot](https://github.com/mujeeb-ali/SIBA_Chatbot)**  
 Students can ask about admissions, departments and campus facilities in everyday language.  
 `Python` `Natural language processing`
 
-**02 · RentEase**  
+**03 · RentEase**  
 Property owners can manage rental listings and track tenants in one place.  
 `Full-stack web development` `Databases`
 
-**03 · Face Recognition Attendance**  
+**04 · Face Recognition Attendance**  
 A camera identifies faces and records attendance automatically.  
 `Python` `OpenCV`
 
-**04 · Secure File Compression**  
+**05 · Secure File Compression**  
 A desktop app compresses files with Huffman coding or LZW and supports encryption.  
 `Java` `Algorithms`
 
