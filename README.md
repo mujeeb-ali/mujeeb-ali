@@ -16,7 +16,7 @@ I also earned the **Google Cybersecurity Professional Certificate**, where I pra
 
 ### `> ls projects/`
 
-**01 · Sukkur IBA AI Chatbot**  
+**01 · [Sukkur IBA AI Chatbot](https://github.com/mujeeb-ali/SIBA_Chatbot)**  
 Students can ask about admissions, departments and campus facilities in everyday language.  
 `Python` `Natural language processing`
 
@@ -31,6 +31,18 @@ A camera identifies faces and records attendance automatically.
 **04 · Secure File Compression**  
 A desktop app compresses files with Huffman coding or LZW and supports encryption.  
 `Java` `Algorithms`
+
+### `> ls repositories/`
+
+| Project | What to explore |
+| --- | --- |
+| [ParseLab](https://github.com/mujeeb-ali/ParseLab) · [Deployment edition](https://github.com/mujeeb-ali/ParseLabonVercell) | Follow a regular expression through automata construction and test a parser step by step. |
+| [Maze Game](https://github.com/mujeeb-ali/MazeGame-DSAProject) | Compare your route with a shortest path found by Dijkstra’s algorithm. |
+| [ATM Management System](https://github.com/mujeeb-ali/ATM-Management-System) | Trace a transaction from a Java Swing screen to MySQL. |
+| [DecodeLabs](https://github.com/mujeeb-ali/DecodeLabs-Internship) | Read my cybersecurity internship reports and explore the desktop checklist. |
+| [Next.js portfolio](https://github.com/mujeeb-ali/mujeeb_ur_rehman_portfolio) · [HTML portfolio](https://github.com/mujeeb-ali/mujeeb-ali.github.io) | Compare the two implementations of my personal site. |
+
+**Coursework** · [DSA](https://github.com/mujeeb-ali/DSA) · [Python](https://github.com/mujeeb-ali/Python) · [Web engineering](https://github.com/mujeeb-ali/web-engineering)
 
 ### `> cat toolbox.md`
 
